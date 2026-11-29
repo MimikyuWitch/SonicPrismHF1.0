@@ -13,7 +13,7 @@
 	player.shield = shield_store;
 	
 	//Position the signpost
-	var _sign = instance_create_depth(player.x, player.y, player.depth, obj_fake_sign);
+	var _sign = instance_create_depth(player.x, player.y, player.depth, obj_signpost_StartOfAct2);
 	_sign.x = marker.x + sign_pos[0];
 	_sign.y = marker.y + sign_pos[1];
 	
