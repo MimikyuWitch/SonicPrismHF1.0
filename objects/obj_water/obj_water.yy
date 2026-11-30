@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_water",
-    "path":"sprites/spr_water/spr_water.yy",
+    "name":"spr_water_editer",
+    "path":"sprites/spr_water_editer/spr_water_editer.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -175,6 +175,8 @@
     {"name":"spr_title_reference_ring","order":4,"path":"sprites/spr_title_reference_ring/spr_title_reference_ring.yy",},
     {"name":"spr_title_reference_sonic","order":6,"path":"sprites/spr_title_reference_sonic/spr_title_reference_sonic.yy",},
     {"name":"spr_title_reference_startbutton","order":5,"path":"sprites/spr_title_reference_startbutton/spr_title_reference_startbutton.yy",},
+    {"name":"spr_water_editer","order":1,"path":"sprites/spr_water_editer/spr_water_editer.yy",},
+    {"name":"spr_water_pool_editor","order":2,"path":"sprites/spr_water_pool_editor/spr_water_pool_editor.yy",},
     {"name":"tex_pal_superknux","order":3,"path":"sprites/tex_pal_superknux/tex_pal_superknux.yy",},
     {"name":"tex_pal_supersonic","order":9,"path":"sprites/tex_pal_supersonic/tex_pal_supersonic.yy",},
     {"name":"tex_pal_supertails","order":10,"path":"sprites/tex_pal_supertails/tex_pal_supertails.yy",},

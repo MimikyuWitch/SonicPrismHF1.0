@@ -40,4 +40,4 @@
 	*/
     
 	//Drawing the water
-    draw_sprite_ext(spr_water, FRAME_TIMER * anim_speed, x, pos_y, sprite_width/spr_width, 1, 0, c_white, 1);
+    //draw_sprite_ext(spr_water, FRAME_TIMER * anim_speed, x, pos_y, sprite_width/spr_width, 1, 0, c_white, 1);

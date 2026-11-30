@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_water_pool",
-    "path":"sprites/spr_water_pool/spr_water_pool.yy",
+    "name":"spr_water_pool_editor",
+    "path":"sprites/spr_water_pool_editor/spr_water_pool_editor.yy",
   },
   "spriteMaskId":null,
   "visible":true,

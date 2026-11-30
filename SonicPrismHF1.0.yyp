@@ -884,6 +884,8 @@
     {"id":{"name":"spr_title_tails_tail","path":"sprites/spr_title_tails_tail/spr_title_tails_tail.yy",},},
     {"id":{"name":"spr_title_tails","path":"sprites/spr_title_tails/spr_title_tails.yy",},},
     {"id":{"name":"spr_trigger","path":"sprites/spr_trigger/spr_trigger.yy",},},
+    {"id":{"name":"spr_water_editer","path":"sprites/spr_water_editer/spr_water_editer.yy",},},
+    {"id":{"name":"spr_water_pool_editor","path":"sprites/spr_water_pool_editor/spr_water_pool_editor.yy",},},
     {"id":{"name":"spr_water_pool","path":"sprites/spr_water_pool/spr_water_pool.yy",},},
     {"id":{"name":"spr_water_splash","path":"sprites/spr_water_splash/spr_water_splash.yy",},},
     {"id":{"name":"spr_water","path":"sprites/spr_water/spr_water.yy",},},

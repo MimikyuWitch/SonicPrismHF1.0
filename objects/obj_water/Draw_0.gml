@@ -50,4 +50,4 @@
 	*/
 	//Draw the water horizon
 	for(var i = 0; i < screen_width + 2; i++)
-		draw_sprite(sprite_index, FRAME_TIMER * anim_speed, (round(cx/spr_width)*spr_width)+spr_width*i, y);
+		draw_sprite(spr_water, FRAME_TIMER * 0.50, (round(cx/spr_width)*spr_width)+spr_width*i, y);
