@@ -36,10 +36,10 @@
 			y_speed = 0;
 			ground_speed = 0;
 			state = player_state_normal;
+			
 			animation_play(animator, ANIM.BREATHE);
 			sound_play(sfx_breathe);
 		}
 		
-		instance_destroy();	
+		instance_destroy();
 	}
-	
