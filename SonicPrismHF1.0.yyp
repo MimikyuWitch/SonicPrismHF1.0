@@ -601,6 +601,7 @@
     {"id":{"name":"spr_bubble_number_4","path":"sprites/spr_bubble_number_4/spr_bubble_number_4.yy",},},
     {"id":{"name":"spr_bubble_number_5","path":"sprites/spr_bubble_number_5/spr_bubble_number_5.yy",},},
     {"id":{"name":"spr_bubble_patch","path":"sprites/spr_bubble_patch/spr_bubble_patch.yy",},},
+    {"id":{"name":"spr_bubble_pop","path":"sprites/spr_bubble_pop/spr_bubble_pop.yy",},},
     {"id":{"name":"spr_bubble_shield_bounce_reverse","path":"sprites/spr_bubble_shield_bounce_reverse/spr_bubble_shield_bounce_reverse.yy",},},
     {"id":{"name":"spr_bubble_shield_bounce","path":"sprites/spr_bubble_shield_bounce/spr_bubble_shield_bounce.yy",},},
     {"id":{"name":"spr_bubble_shield_other","path":"sprites/spr_bubble_shield_other/spr_bubble_shield_other.yy",},},

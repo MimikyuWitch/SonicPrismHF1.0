@@ -23,7 +23,7 @@
   ],
   "name":"spr_monitor_icon_10ring",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Monitors",
     "path":"folders/Sprites/Stage Sprites/Common Objects/Monitors.yy",
@@ -78,7 +78,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":11,
-    "yorigin":8,
+    "yorigin":6,
   },
   "swatchColours":null,
   "swfPrecision":2.525,

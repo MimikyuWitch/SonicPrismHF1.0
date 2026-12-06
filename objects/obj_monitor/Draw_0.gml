@@ -11,4 +11,4 @@
 	draw_sprite(monitor_icon, 0, x, floor(y) - iconOffset);
 	
 	//Draw monitor static
-	draw_sprite(spr_monitor_static, min((FRAME_TIMER / 4) mod 30, 7), x, floor(y) - iconOffset);
+	draw_sprite(spr_monitor_static, FRAME_TIMER * 0.25, x, floor(y) - iconOffset);

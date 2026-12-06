@@ -148,6 +148,7 @@
     {"name":"spr_animal_micky","order":2,"path":"sprites/spr_animal_micky/spr_animal_micky.yy",},
     {"name":"spr_animal_tocky","order":3,"path":"sprites/spr_animal_tocky/spr_animal_tocky.yy",},
     {"name":"spr_animal_wocky","order":1,"path":"sprites/spr_animal_wocky/spr_animal_wocky.yy",},
+    {"name":"spr_bubble_pop","order":3,"path":"sprites/spr_bubble_pop/spr_bubble_pop.yy",},
     {"name":"spr_font_random","order":1,"path":"sprites/spr_font_random/spr_font_random.yy",},
     {"name":"spr_font_titlecard","order":3,"path":"sprites/spr_font_titlecard/spr_font_titlecard.yy",},
     {"name":"spr_levsel_bg2","order":6,"path":"sprites/spr_levsel_bg2/spr_levsel_bg2.yy",},
